@@ -1,0 +1,114 @@
+@import url('https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700&family=Lexend+Deca:wght@400&display=swap');
+
+:root{
+  --orange: hsl(31, 77%, 52%);
+  --cyan: hsl(184, 100%, 22%);
+  --green: hsl(179, 100%, 13%);
+  --para-white: hsla(0, 0%, 100%, 0.75);
+  --bg-gray: hsl(0, 0%, 95%);
+}
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+  min-height: 100vh;
+  font-size: 15px;
+  font-family: 'Lexend Deca', sans-serif;
+  background: var(--bg-gray);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.container{
+  max-width: 900px;
+  padding: 0 2rem;
+}
+
+#cars-type .row{
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+ justify-content: center;
+ align-items: center;
+ min-height: 100vh;
+ 
+}
+
+#cars-type .row .col{
+  padding: 45px;
+}
+
+#cars-type .col:first-child{
+  background: var(--orange);
+  border-top-left-radius: 10px;
+  border-bottom-left-radius: 10px;
+}
+
+#cars-type .col:nth-child(2){
+  background: var(--cyan);
+}
+
+#cars-type .col:last-child{
+  background: var(--green);
+  border-bottom-right-radius: 10px;
+  border-top-right-radius: 10px;
+}
+
+#cars-type .col:first-child .btn{
+    color: var(--orange) ;
+}
+#cars-type .col:nth-child(2) .btn{
+  color: var(--cyan);
+}
+#cars-type .col:last-child .btn{
+ color: var(--green);
+}
+#cars-type .row .col h2{
+  font-family: 'Big Shoulders Display', sans-serif;
+  font-size: 32px;
+  color: var(--bg-gray);
+  margin: 30px 0;
+}
+
+#cars-type .row .col p{
+  color: var(--para-white);
+  line-height: 1.6;
+  margin-bottom: 6rem;
+}
+#cars-type .row .col  .btn{
+  background-color: var(--bg-gray);
+  padding: 12px 25px;
+  border-radius: 20px;
+  border: 1px solid var(--para-white);
+  text-decoration: none;
+}
+#cars-type .row .col  .btn:hover{
+    background-color: transparent;
+    color: var(--para-white);
+}
+
+/* responsive */ 
+@media (max-width: 800px){
+    .container{
+        padding: 5rem 2rem;
+    }
+    
+    #cars-type .row{
+        grid-template-columns: 1fr;
+    }
+    
+    #cars-type .col:first-child{
+        border-bottom-left-radius: 0px;
+        border-top-right-radius: 10px;
+    }
+
+    #cars-type .col:last-child{
+        border-top-right-radius: 0px;
+        border-bottom-left-radius: 10px;
+    }
+
+}
