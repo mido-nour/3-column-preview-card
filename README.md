@@ -23,8 +23,11 @@ The layout is responsive and adapts to smaller screen sizes.
 Open `index.html` in a web browser.
 
 
+## Live Demo
+https://mido-nour.github.io/3-column-preview-card/
+
 ## Credits
 Frontend Mentor — 3-column preview card component challenge
 
-## links about code 
+
 
